@@ -1,2 +1,0 @@
-# VISIONARY
-object detection
